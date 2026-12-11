@@ -1,0 +1,11 @@
+import { orpc } from "../lib/api";
+export const siteQuery = () => orpc.siteContent.get.queryOptions();
+export const saveContentMutation = () => orpc.siteContent.save.mutationOptions();
+export const ticketQuery = () => orpc.inquiries.ticket.queryOptions({ staleTime: 0, gcTime: 0, retry: false, refetchOnWindowFocus: false });
+export const submitMutation = () => orpc.inquiries.submit.mutationOptions();
+export const staffQuery = () => orpc.inquiries.access.queryOptions({ retry: false });
+export const inquiryQuery = () => orpc.inquiries.list.queryOptions({ retry: false });
+export const deleteMutation = () => orpc.inquiries.delete.mutationOptions();
+export const statusMutation = () => orpc.inquiries.status.mutationOptions();
+export const purgeMutation = () => orpc.inquiries.purge.mutationOptions();
+export const exportMutation = () => orpc.inquiries.export.mutationOptions();
